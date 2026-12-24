@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-<!--
+#
+
 I'm Arash KamanBedst, a Computer Science student at York University (Lassonde)
 
 I have been working on a couple different projects but here is a couple worth mentioning, 
@@ -14,5 +15,5 @@ How to reach me: arash.kamanbedast@yahoo.com
 
 
 
-- Fun fact: i love cars, and technologies. 
--->
+- Fun fact: i love cars, and technologies.
+#
