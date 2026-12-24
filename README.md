@@ -1,16 +1,18 @@
 ## Hi there 👋
 
 <!--
-**CallMeArash/CallMeArash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Arash KamanBedst, a Computer Science student at York University (Lassonde)
 
-Here are some ideas to get you started:
+I have been working on a couple different projects but here is a couple worth mentioning, 
+  1. MotionBridge (iPhone ARKit + Python) 
+  2. prepping for the 2027 Apple Swift Student Challenge. 
+  3. Co-producer at @YourTurn_TV & ThreeWheelDrive
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I'm currently about to start learning Swift, and have working knowledge on Python, C#, Java, Unreal, DaVinci Resolve, Adobe Photoshop. 
+
+How to reach me: arash.kamanbedast@yahoo.com
+
+
+
+- Fun fact: i love cars, and technologies. 
 -->
